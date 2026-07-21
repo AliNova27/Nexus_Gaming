@@ -1,0 +1,634 @@
+body {
+  background: linear-gradient(#202022, #03084e) !important ;
+  font-family: Roboto;
+  font-size: 16px;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.5;
+  margin: 0;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background-image: url("../img/Resident-evil-4-Remake.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  padding-top: 200px;
+  box-sizing: border-box;
+}
+
+/* لایه تیره روی عکس */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.75)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  margin-right: 8%;
+}
+
+.hero-subtitle {
+  color: #00ffc8;
+  font-size: 18px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  color: white;
+  font-size: 90px;
+  font-weight: 900;
+  line-height: 1;
+  margin: 0 0 20px 0;
+}
+
+.hero-title span {
+  color: #ff3b3b;
+}
+
+.hero-description {
+  color: #d6d6d6;
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* دکمه ها */
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-btn,
+.hero-btn2 {
+  padding: 14px 35px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-btn {
+  background: #0066ff;
+  color: white;
+}
+
+.hero-btn:hover {
+  background: #008cff;
+  transform: translateY(-3px);
+}
+
+.hero-btn2 {
+  border: 2px solid white;
+  color: white;
+}
+
+.hero-btn2:hover {
+  background: white;
+  color: black;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  z-index: 1000;
+  transition: 0.35s;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+}
+
+h1 {
+  color: white;
+  font-size: 32px;
+}
+
+h2 {
+  color: white;
+  font-size: 24px;
+}
+
+h3 {
+  color: white;
+  font-size: 20px;
+}
+
+p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-family: Vazirmatn;
+  color: white;
+}
+
+a {
+  font-size: 17px;
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  width: 70%;
+  background: linear-gradient(45deg, #0066ff, #00ccff);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 15px;
+  color: white;
+  transition: 0.3s;
+  display: block;
+  margin: 0 auto;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ccff;
+}
+
+/* ================= IMAGE ================= */
+
+img {
+  max-width: 100%;
+  width: 80%;
+  height: auto;
+  border: 3px solid #007bff;
+  border-radius: 20px;
+  transition: all 0.6s ease;
+}
+
+img:hover {
+  border-color: #ff4757;
+  transform: scale(1.02);
+}
+
+img:not(.logo) {
+  display: block;
+  margin: 0 auto;
+}
+
+.h2-game {
+  text-align: center;
+  font-size: 200%;
+}
+
+/* ================= TABLE ================= */
+
+table {
+  border: 1px;
+  width: min(900px, 95%);
+  margin: auto;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: white;
+}
+
+th,
+td {
+  border: 1px solid #0471ff;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #05076b;
+}
+
+tr:hover {
+  background: #021bfd;
+}
+
+/* ================= ABOUT BOX ================= */
+
+.about {
+  width: min(700px, 90%);
+  margin: 20px auto;
+  border: 1px solid #ff4757;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: #161631;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  border: none;
+}
+/* ================= NAV ================= */
+
+nav {
+  background: none;
+  padding: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #00aaff;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00c8ff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ================= HAMBURGER ================= */
+
+.hamburger {
+  display: none;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+/* ================= GAME GENRE ================= */
+
+.game-genre {
+  width: min(500px, 90%);
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.game-genre h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.genre {
+  flex: 1 1 calc(50% - 10px);
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  transition: 0.3s;
+}
+
+.genre:hover {
+  transform: scale(1.03);
+  color: aqua;
+}
+
+/* ================= BOXES ================= */
+
+.page-header {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.about-box,
+.contact-box,
+.news-box {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.news {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+input,
+textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  padding-right: 1%;
+  border-radius: 10px;
+  border: none;
+}
+
+/* ================= VIDEO ================= */
+
+video {
+  width: 60%;
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #001aff;
+  border-radius: 20px;
+  transition: all 0.6s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+video:hover {
+  border-color: #ff4757;
+  transform: scale(1.02);
+}
+
+/* ================= SLIDER ================= */
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  width: 100%;
+  scrollbar-width: none;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 280px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  border-color: #00aaff;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.card h3 {
+  text-align: center;
+  padding: 10px;
+  margin: 0;
+  color: white;
+}
+
+.sliderButton {
+  width: 5%;
+}
+
+.p-name {
+  text-align: left;
+  margin: 1%;
+}
+
+.t-size {
+  font-size: 120%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 130px 20px 60px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-btn,
+  .hero-btn2 {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    width: 220px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 15px;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .game-genre,
+  .about,
+  .about-box,
+  .contact-box,
+  .news-box {
+    width: 92%;
+  }
+
+  .genres {
+    flex-direction: column;
+  }
+
+  img,
+  video {
+    width: 100%;
+    height: auto;
+  }
+
+  table {
+    width: 100%;
+    font-size: 13px;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .slider-container {
+    flex-direction: column;
+  }
+
+  .slider {
+    gap: 15px;
+  }
+
+  .card {
+    min-width: 240px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+  }
+
+  button {
+    width: min(300px, 90%);
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.news-box,
+.contact-box,
+.about-box {
+  width: 80%;
+}
+
+.h2 {
+  text-align: center;
+  padding: 10px;
+  font-size: 200%;
+}

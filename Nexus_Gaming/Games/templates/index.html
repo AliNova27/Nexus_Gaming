@@ -1,0 +1,144 @@
+{% load static %}
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus Gaming</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/x-icon" href="Nexus-Gaming.webp" />
+    <link rel="stylesheet" href="{% static 'Games/css/style.css' %}">
+  </head>
+
+  <body>
+    <header class="header">
+      <h1 class="title">
+        Nexus Gaming | خانه
+        <img src="Nexus-Gaming.webp" alt="Logo" class="logo" />
+      </h1>
+
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+      <nav id="navMenu">
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="parts/games.html">بازی‌ها</a></li>
+          <li><a href="parts/news.html">اخبار</a></li>
+          <li><a href="parts/about-us.html">درباره ما</a></li>
+          <li><a href="parts/Contact-Us.html">تماس با ما</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-subtitle">WELCOME TO</p>
+
+        <h1 class="hero-title">NEXUS GAMING</h1>
+
+        <p class="hero-description">
+          Discover the best games, latest news and reviews.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="parts/games.html" class="hero-btn"> ویترین بازی‌ها </a>
+
+          <a href="parts/news.html" class="hero-btn2"> اخبار </a>
+        </div>
+      </div>
+    </section>
+
+    <h2>🔥 بازی‌های محبوب</h2>
+
+    <div class="slider-container">
+      <button
+        style="width: 60px; height: 60px; border-radius: 50%"
+        class="sliderButton"
+        onclick="slideLeft()"
+      >
+        ❮
+      </button>
+
+      <div class="slider" id="gameSlider">
+        <div class="card">
+          <a href="games/Elden Ring.html"
+            ><img src="img/elden-ring.webp" alt="elden-ring"
+          /></a>
+          <h3>Elden Ring</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/Ghost of Tsushima.html"
+            ><img src="img/ghost-of-tsushima.webp" alt="ghost-of-tsushima"
+          /></a>
+          <h3>Ghost of tsushima</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/Red Dead Redemption 2.html"
+            ><img
+              src="img/red-dead-redemption-2.webp"
+              alt="red-dead-redemption-2"
+          /></a>
+          <h3>red dead redemption 2</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/Resident Evil 4 Remake.html"
+            ><img
+              src="img/Resident-evil-4-Remake.webp"
+              alt="Resident-evil-4-Remake"
+          /></a>
+          <h3>Resident evil 4 Remake</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/the last of us part ii.html"
+            ><img src="img/the last of us 2 .webp" alt="The last of us II"
+          /></a>
+          <h3>The last of us II</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/silent Hill 2.html"
+            ><img
+              src="img/silent-hill-2-remake-.webp"
+              alt="silent-hill-2-remake-"
+          /></a>
+          <h3>silent hill 2 remake</h3>
+        </div>
+
+        <div class="card">
+          <a href="games/the last of us part i.html"
+            ><img src="img/the last of us 1.webp" alt="The last of us I"
+          /></a>
+          <h3>The last of us I</h3>
+        </div>
+      </div>
+
+      <button
+        style="width: 60px; height: 60px; border-radius: 50%"
+        class="sliderButton"
+        onclick="slideRight()"
+      >
+        ❯
+      </button>
+    </div>
+
+    <h2>برای رفتن به ویترین بازی‌ها دکمه زیر را کلیک کنید 👇😉</h2>
+
+    <button style="width: 100%; height: 7em">
+      <a style="color: white" href="parts/games.html"> ویترین بازی‌ها </a>
+    </button>
+
+    <br /><br /><br /><br />
+    <br /><br /><br /><br />
+    <footer>
+      <p style="text-align: left">© 2026 Nexus Gaming</p>
+    </footer>
+
+    <script src="Js/script.js"></script>
+  </body>
+</html>
